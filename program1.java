@@ -43,8 +43,4 @@ public class MatrixAddition1 {
 
         sc.close();
     }
-<<<<<<< HEAD
-}
-=======
-}
->>>>>>> origin/main
+
