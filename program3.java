@@ -46,4 +46,4 @@ class Student
 
         sc.close();
     }
-}
+} 
