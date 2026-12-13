@@ -4,7 +4,7 @@ enum Department {
     CSE, ISE, ECE, MECH
 }
 
-public class DepartmentDemo {
+public class program9 {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
